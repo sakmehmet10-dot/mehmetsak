@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mehmet Sak — B2 Aviyonik &amp; Roket Sistemleri</title>
+  <meta name="description" content="Mehmet Sak — İstinye Üniversitesi Uçak Teknolojisi (B2 Aviyonik), TEKNOFEST Aether Rocket Team Kaptanı, SHGM İHA-1 &amp; FAA AMT Silver." />
+  <meta name="author" content="Mehmet Sak" />
+  <link rel="canonical" href="https://mehmetsak.com.tr" />
+  <meta property="og:title" content="Mehmet Sak — B2 Aviyonik &amp; Roket Sistemleri" />
+  <meta property="og:description" content="Uçak Teknolojisi (B2 Aviyonik) • TEKNOFEST Aether Rocket Team Kaptanı • İstanbul" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mehmetsak.com.tr" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mehmet Sak",
+    "url": "https://mehmetsak.com.tr",
+    "jobTitle": "Uçak Teknolojisi (B2 Aviyonik) & Aether Rocket Team Kaptanı",
+    "affiliation": {
+      "@type": "EducationalOrganization",
+      "name": "İstinye Üniversitesi"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/mehmetsak"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0d1424;
+      --card: #111a2e;
+      --ink: #f1f5f9;
+      --muted: #94a3b8;
+      --subtle: #64748b;
+      --border: rgba(148, 163, 184, 0.15);
+      --accent: #38bdf8;
+      --accent-bg: rgba(56, 189, 248, 0.1);
+      --grid: rgba(56, 189, 248, 0.035);
+      --ok: #10b981;
+    }
+    [data-theme="light"] {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --card: #f8fafc;
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f3d68;
+      --accent-bg: rgba(15, 61, 104, 0.07);
+      --grid: rgba(15, 61, 104, 0.04);
+      --ok: #059669;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      background-image:
+        linear-gradient(to right, var(--grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+      background-size: 36px 36px;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      padding: 10px 20px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .topbar-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .status { display: flex; align-items: center; gap: 8px; }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--ok);
+      box-shadow: 0 0 8px var(--ok);
+    }
+    .toggles { display: flex; gap: 6px; }
+    .t-btn {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 4px 9px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .t-btn:hover { border-color: var(--accent); color: var(--accent); }
+    main {
+      max-width: 820px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .shell {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+    .shell::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+    }
+    .tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-bg);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.04em;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(32px, 5vw, 44px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+    .headline {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+    .summary {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 660px;
+      margin-bottom: 30px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .box-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .box-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .box-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .link-btn {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 500;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    .link-btn.primary {
+      background: var(--accent);
+      color: #060911;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    [data-theme="light"] .link-btn.primary { color: #ffffff; }
+    .link-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .link-btn.primary:hover { opacity: 0.9; color: #060911; }
+    [data-theme="light"] .link-btn.primary:hover { color: #ffffff; }
+    footer {
+      text-align: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      color: var(--subtle);
+      padding: 20px;
+    }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--accent);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    @media (max-width: 720px) {
+      .grid { grid-template-columns: 1fr; }
+      .shell { padding: 26px 20px; }
+      .zulu { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="status">
+        <span class="dot"></span>
+        <span>MEHMETSAK.COM.TR</span>
+        <span class="zulu" id="zulu">• UTC --:--Z</span>
+      </div>
+      <div class="toggles">
+        <button class="t-btn" id="langBtn" onclick="toggleLang()">EN</button>
+        <button class="t-btn" id="themeBtn" onclick="toggleTheme()">LIGHT</button>
+      </div>
+    </div>
+  </div>
+  <main>
+    <div class="shell">
+      <div class="tag">B2 AVIONICS • AEROSPACE &amp; ROCKETRY</div>
+      <h1>Mehmet Sak</h1>
+      <div class="headline" data-tr="Uçak Teknolojisi (B2 Aviyonik) • Aether Rocket Team Kaptanı" data-en="Aircraft Technology (B2 Avionics) • Aether Rocket Team Captain">
+        Uçak Teknolojisi (B2 Aviyonik) • Aether Rocket Team Kaptanı
+      </div>
+      <p class="summary" data-tr="İstinye Üniversitesi Uçak Teknolojisi (B2 Aviyonik) öğrencisi ve TEKNOFEST Orta İrtifa Roket kategorisinde mücadele eden Aether Rocket Team kaptanı. Hava aracı aviyonik sistemleri, uçuş simülasyonları ve insansız hava sistemleri üzerine çalışmaktadır." data-en="Aircraft Technology (B2 Avionics track) student at Istinye University and Team Captain of Aether Rocket Team competing in the TEKNOFEST Medium-Altitude Rocket Competition. Focused on aircraft avionics systems, flight simulation, and unmanned aerial systems.">
+        İstinye Üniversitesi Uçak Teknolojisi (B2 Aviyonik) öğrencisi ve TEKNOFEST Orta İrtifa Roket kategorisinde mücadele eden Aether Rocket Team kaptanı. Hava aracı aviyonik sistemleri, uçuş simülasyonları ve insansız hava sistemleri üzerine çalışmaktadır.
+      </p>
+      <div class="grid">
+        <div class="box">
+          <div class="box-code">01 // AVIONICS</div>
+          <div class="box-title" data-tr="B2 Aviyonik &amp; Bakım" data-en="B2 Avionics &amp; Maintenance">B2 Aviyonik &amp; Bakım</div>
+          <div class="box-desc" data-tr="İstinye Üniversitesi Uçak Teknolojisi • FAA AMT Silver • EASA Part-66 hazırlığı." data-en="Istinye University Aircraft Technology • FAA AMT Silver • EASA Part-66 track.">
+            İstinye Üniversitesi Uçak Teknolojisi • FAA AMT Silver • EASA Part-66 hazırlığı.
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-code">02 // FLIGHT &amp; UAS</div>
+          <div class="box-title" data-tr="Roket &amp; İHA Sistemleri" data-en="Rocketry &amp; UAS">Roket &amp; İHA Sistemleri</div>
+          <div class="box-desc" data-tr="TEKNOFEST 8.000 ft Roket Kaptanı • SHGM İHA-1 • EUROCONTROL PBN &amp; A1/A3." data-en="TEKNOFEST 8,000 ft Rocket Captain • SHGM UAV-1 • EUROCONTROL PBN &amp; A1/A3.">
+            TEKNOFEST 8.000 ft Roket Kaptanı • SHGM İHA-1 • EUROCONTROL PBN &amp; A1/A3.
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-code">03 // BRIEFINGS</div>
+          <div class="box-title" data-tr="Yayınlar &amp; Notlar
